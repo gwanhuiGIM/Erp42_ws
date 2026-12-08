@@ -114,7 +114,7 @@ colcon_ws/
 <details open>
 <summary>노드 구성도</summary>
 
-칸은 하는 일, 화살표는 주고받는 내용입니다. 노드·토픽 이름과 코드 위치는 그림 아래 표에 있습니다. 차량 통신 칸 두 개는 같은 노드(`erp42_serial`)의 수신 쪽과 송신 쪽입니다.
+칸은 하는 일, 화살표는 주고받는 내용입니다. 노드·토픽 이름과 코드 위치는 그림 아래 표에 있습니다. 차량 통신 칸 두 개는 같은 노드(`erp42_serial`)의 수신 쪽과 송신 쪽입니다. 명령 선택 칸(`erp42_controller`)은 launch에 연결되지 않은 프로토타입입니다.
 
 ![시스템 구조](assets/chart_system_overview.png)
 
