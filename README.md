@@ -116,6 +116,11 @@ colcon_ws/
 
 칸은 하는 일, 화살표는 주고받는 내용입니다. 노드·토픽 이름과 코드 위치는 그림 아래 표에 있습니다. 차량 통신 칸 두 개는 같은 노드(`erp42_serial`)의 수신 쪽과 송신 쪽입니다.
 
+![시스템 구조](assets/chart_system_overview.png)
+
+<details>
+<summary>Mermaid 원본</summary>
+
 ```mermaid
 flowchart TB
     subgraph LOC["위치 추정"]
@@ -140,6 +145,8 @@ flowchart TB
     TRACK -->|"경로 추종 명령 (brake=2)<br/>경로 추종 → 명령 선택"| ACT
     LANE -->|"차선 명령 (brake=3)<br/>차선 인식 → 명령 선택"| ACT
 ```
+
+</details>
 
 | 칸 | 코드 | 주고받는 토픽 |
 |---|---|---|
